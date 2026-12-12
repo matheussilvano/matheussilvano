@@ -136,24 +136,24 @@
 <circle cx="570.0" cy="181.5" r="3.5" fill="#ffd479" class="tw"/>
 <circle cx="576.0" cy="205.2" r="4.5" fill="#7ee787" class="tw" style="animation-delay:1.9s"><title>nrzz/claude-cost-guard#10: Suggest the nearest model when a budget model name matches nothing (merged)</title></circle>
 <text x="570.0" y="293.5" font-size="11" fill="#c9d1d9" text-anchor="middle">claude-cost-guard</text>
-<line x1="630.0" y1="182.4" x2="599.2" y2="190.4" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
-<line x1="599.2" y1="190.4" x2="620.6" y2="204.5" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
-<line x1="620.6" y1="204.5" x2="627.0" y2="158.5" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
-<circle cx="630.0" cy="182.4" r="3.5" fill="#ffd479" class="tw"/>
-<circle cx="599.2" cy="190.4" r="4.5" fill="#7ee787" class="tw" style="animation-delay:1.0s"><title>obielin/skillshield#91: Flag Unicode tag characters and scan the text they hide (merged)</title></circle>
-<circle cx="620.6" cy="204.5" r="4.5" fill="#7ee787" class="tw" style="animation-delay:1.7s"><title>obielin/skillshield#90: Flag the whole environment sent over HTTP in SG-002 (merged)</title></circle>
-<circle cx="627.0" cy="158.5" r="4.5" fill="#7ee787" class="tw" style="animation-delay:0.5s"><title>obielin/skillshield#89: Flag curl/wget piped into a shell in SG-006 (merged)</title></circle>
-<text x="630.0" y="294.4" font-size="11" fill="#c9d1d9" text-anchor="middle">skillshield</text>
-<line x1="690.0" y1="214.8" x2="718.9" y2="203.9" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
-<line x1="718.9" y1="203.9" x2="660.8" y2="219.1" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
-<circle cx="690.0" cy="214.8" r="3.5" fill="#ffd479" class="tw"/>
-<circle cx="718.9" cy="203.9" r="4.5" fill="#7ee787" class="tw" style="animation-delay:2.7s"><title>redis/mcp-redis#203: Read messages that follow the subscribe confirmation (merged)</title></circle>
-<circle cx="660.8" cy="219.1" r="4.5" fill="#7ee787" class="tw" style="animation-delay:2.5s"><title>redis/mcp-redis#202: Keep one Redis client per decode_responses mode (merged)</title></circle>
-<text x="690.0" y="326.8" font-size="11" fill="#c9d1d9" text-anchor="middle">mcp-redis</text>
-<line x1="750.0" y1="150.3" x2="718.7" y2="149.5" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
-<circle cx="750.0" cy="150.3" r="3.5" fill="#ffd479" class="tw"/>
-<circle cx="718.7" cy="149.5" r="4.5" fill="none" stroke="#58a6ff" stroke-width="1.6" class="pu"><title>scylladb/scylla-rust-driver#2021: docs: add a chapter and an example for CachingSession (open)</title></circle>
-<text x="750.0" y="262.3" font-size="11" fill="#c9d1d9" text-anchor="middle">scylla-rust-driver</text>
+<line x1="630.0" y1="214.8" x2="658.9" y2="203.9" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
+<line x1="658.9" y1="203.9" x2="600.8" y2="219.1" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
+<circle cx="630.0" cy="214.8" r="3.5" fill="#ffd479" class="tw"/>
+<circle cx="658.9" cy="203.9" r="4.5" fill="#7ee787" class="tw" style="animation-delay:2.7s"><title>redis/mcp-redis#203: Read messages that follow the subscribe confirmation (merged)</title></circle>
+<circle cx="600.8" cy="219.1" r="4.5" fill="#7ee787" class="tw" style="animation-delay:2.5s"><title>redis/mcp-redis#202: Keep one Redis client per decode_responses mode (merged)</title></circle>
+<text x="630.0" y="326.8" font-size="11" fill="#c9d1d9" text-anchor="middle">mcp-redis</text>
+<line x1="690.0" y1="150.3" x2="658.7" y2="149.5" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
+<circle cx="690.0" cy="150.3" r="3.5" fill="#ffd479" class="tw"/>
+<circle cx="658.7" cy="149.5" r="4.5" fill="none" stroke="#58a6ff" stroke-width="1.6" class="pu"><title>scylladb/scylla-rust-driver#2021: docs: add a chapter and an example for CachingSession (open)</title></circle>
+<text x="690.0" y="262.3" font-size="11" fill="#c9d1d9" text-anchor="middle">scylla-rust-driver</text>
+<line x1="750.0" y1="192.0" x2="718.3" y2="183.8" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
+<line x1="718.3" y1="183.8" x2="720.3" y2="188.0" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
+<line x1="720.3" y1="188.0" x2="757.4" y2="167.4" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
+<circle cx="750.0" cy="192.0" r="3.5" fill="#ffd479" class="tw"/>
+<circle cx="718.3" cy="183.8" r="4.5" fill="#7ee787" class="tw" style="animation-delay:2.7s"><title>skillshield-hq/skillshield#91: Flag Unicode tag characters and scan the text they hide (merged)</title></circle>
+<circle cx="720.3" cy="188.0" r="4.5" fill="#7ee787" class="tw" style="animation-delay:1.5s"><title>skillshield-hq/skillshield#90: Flag the whole environment sent over HTTP in SG-002 (merged)</title></circle>
+<circle cx="757.4" cy="167.4" r="4.5" fill="#7ee787" class="tw" style="animation-delay:0.9s"><title>skillshield-hq/skillshield#89: Flag curl/wget piped into a shell in SG-006 (merged)</title></circle>
+<text x="750.0" y="304.0" font-size="11" fill="#c9d1d9" text-anchor="middle">skillshield</text>
 <line x1="810.0" y1="145.3" x2="787.6" y2="130.8" stroke="#6f86b8" stroke-opacity=".5" stroke-width="1"/>
 <circle cx="810.0" cy="145.3" r="3.5" fill="#ffd479" class="tw"/>
 <circle cx="787.6" cy="130.8" r="4.5" fill="#7ee787" class="tw" style="animation-delay:2.6s"><title>voyager-browser/voyager#95: feat(shortcuts): focus the address bar with Alt+D (merged)</title></circle>

@@ -106,7 +106,7 @@ Every pull request I send to a project that isn't mine becomes a star. Stars fro
 | [Snorlark/plop-ui](https://github.com/Snorlark/plop-ui) | [feat(react): add a name prop to Select and MultiSelect](https://github.com/Snorlark/plop-ui/pull/130) | 2026-11-05 |
 | [redis/mcp-redis](https://github.com/redis/mcp-redis) | [Read messages that follow the subscribe confirmation](https://github.com/redis/mcp-redis/pull/203) | 2026-11-23 |
 | [redis/mcp-redis](https://github.com/redis/mcp-redis) | [Keep one Redis client per decode_responses mode](https://github.com/redis/mcp-redis/pull/202) | 2026-11-23 |
-| [obielin/skillshield](https://github.com/obielin/skillshield) | [Flag Unicode tag characters and scan the text they hide](https://github.com/obielin/skillshield/pull/91) | 2026-11-10 |
+| [skillshield-hq/skillshield](https://github.com/skillshield-hq/skillshield) | [Flag Unicode tag characters and scan the text they hide](https://github.com/skillshield-hq/skillshield/pull/91) | 2026-11-10 |
 | [kividbio/kividb](https://github.com/kividbio/kividb) | [LangGraph harness: drop only this run's indexes](https://github.com/kividbio/kividb/pull/343) | 2026-11-04 |
 | [kividbio/kividb](https://github.com/kividbio/kividb) | [Mem0 harness: Redis vector store and the Memory API](https://github.com/kividbio/kividb/pull/342) | 2026-11-04 |
 | [kividbio/kividb](https://github.com/kividbio/kividb) | [LlamaIndex harness: drop only this run's indexes, and correct the report](https://github.com/kividbio/kividb/pull/341) | 2026-11-04 |
